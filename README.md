@@ -60,7 +60,7 @@ The backend serves as the core of the system, responsible for processing request
 - **Design Pattern:** Repository Pattern
 - **Data Transfer:** DTOs (Request / Response models)
 - **API Testing:** Postman
-- **API Documentation:** Swagger
+- **API Documentation:** Swagger & Scalar
 
 ---
 
